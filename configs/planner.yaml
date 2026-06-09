@@ -1,0 +1,13 @@
+planner:
+  lambda_risk: 2.0
+  lambda_turn: 0.3
+  max_expansions: 20000
+  allow_diagonal: true
+risk_los:
+  safety_threshold: 0.45
+  uncertainty_weight: 1.0
+  occupancy_threshold: 0.5
+model:
+  input_channels: 7
+  checkpoint: ""
+

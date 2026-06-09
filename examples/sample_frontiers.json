@@ -1,0 +1,5 @@
+[
+  {"id": "frontier_near", "position": [0.0, 5.0], "semantic_weight": 1.0},
+  {"id": "frontier_semantic", "position": [5.0, 0.0], "semantic_weight": 100.0}
+]
+

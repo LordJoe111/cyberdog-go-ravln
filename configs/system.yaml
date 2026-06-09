@@ -1,0 +1,10 @@
+system:
+  name: cyberdog-go-ravln
+  dry_run: true
+  map_size: 200
+  map_resolution: 0.05
+  semantic_rate_hz: 1.5
+  control_rate_hz: 10.0
+  decision_timeout_ms: 300
+  fail_safe_on_exception: true
+

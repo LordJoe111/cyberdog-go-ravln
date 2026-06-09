@@ -1,0 +1,8 @@
+{
+  "target_text": "office chair",
+  "pose": "identity",
+  "rgb_shape": [32, 32, 3],
+  "depth_shape": [32, 32],
+  "dry_run": true
+}
+

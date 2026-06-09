@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.token
+
+# Weights, datasets, logs, videos, outputs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+data/
+datasets/
+outputs/
+output/
+logs/
+video_dir/
+videos/
+*.log
+*.bag
+*.db3
+
+# ROS 2 workspace artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

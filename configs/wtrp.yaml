@@ -1,0 +1,9 @@
+wtrp:
+  exact_max_frontiers: 8
+  heuristic: greedy_insertion_2opt
+  semantic_weight_floor: 0.01
+cost_model:
+  length_weight: 1.0
+  risk_weight: 1.0
+  turn_weight: 0.2
+

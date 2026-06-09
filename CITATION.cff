@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use CyberDog GO-RAVLN, please cite this software and the relevant upstream papers and projects."
+title: "CyberDog GO-RAVLN: Global-Ordering Risk-Aware Vision-Language Navigation for Xiaomi CyberDog2"
+version: "0.1.0"
+date-released: "2026-06-09"
+license: "MIT"
+authors:
+  - name: "GO-RAVLN contributors"
+repository-code: "https://github.com/LordJoe111/cyberdog-go-ravln"
+keywords:
+  - "vision-language navigation"
+  - "quadruped robot"
+  - "CyberDog2"
+  - "WTRP"
+  - "risk-aware planning"
+  - "Lazy-Theta*"

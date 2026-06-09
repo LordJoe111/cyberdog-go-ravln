@@ -1,0 +1,10 @@
+safety:
+  dry_run: true
+  max_linear_x: 0.25
+  max_linear_y: 0.0
+  max_angular_z: 0.6
+  high_level_timeout_s: 1.0
+  stop_on_empty_path: true
+  stop_on_exception: true
+  require_explicit_real_motion: true
+

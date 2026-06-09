@@ -1,0 +1,13 @@
+topics:
+  rgb: /camera/color/image_raw
+  depth: /camera/depth/image_raw
+  camera_info: /camera/color/camera_info
+  odom: /odom
+  imu: /imu
+  scan: /scan
+  occupancy_grid: /map
+  cmd_vel: /cmd_vel
+  semantic_value_map: /go_ravln/semantic_value_map
+  global_path: /go_ravln/global_path
+dry_run: true
+
